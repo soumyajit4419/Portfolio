@@ -1,4 +1,5 @@
 import React from "react";
+import { getTranslations } from "next-intl/server";
 import { SiNextdotjs, SiNestjs, SiPhp, SiPrisma } from "react-icons/si";
 
 const skills = [
@@ -19,12 +20,14 @@ const skills = [
   { label: "Git",          icon: <img src="/assets/TechIcons/Git.svg" className="h-4 w-4" alt="" /> },
 ];
 
-const Techstack: React.FC = () => {
+const Techstack: React.FC = async () => {
+  const t = await getTranslations("Techstack");
+
   return (
     <section className="py-16 text-center">
-      <p className="text-xs uppercase tracking-[0.3em] text-accent/80 mb-3">Stack</p>
+      <p className="text-xs uppercase tracking-[0.3em] text-accent/80 mb-3">{t("label")}</p>
       <h2 className="text-3xl md:text-4xl font-bold text-white mb-10">
-        Minhas <span className="text-gradient">habilidades</span>
+        {t.rich("heading", { accent: (chunks) => <span className="text-gradient">{chunks}</span> })}
       </h2>
       <div className="flex flex-wrap justify-center gap-3">
         {skills.map(({ label, icon }) => (

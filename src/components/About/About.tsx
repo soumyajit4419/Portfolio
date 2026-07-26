@@ -1,4 +1,5 @@
 import React from "react";
+import { getTranslations } from "next-intl/server";
 import Github from "./Github";
 import Techstack from "./Techstack";
 import Aboutcard from "./AboutCard";
@@ -6,7 +7,9 @@ import Toolstack from "./Toolstack";
 
 const avatarImg = "/assets/avatar.svg";
 
-const About: React.FC = () => {
+const About: React.FC = async () => {
+  const t = await getTranslations("About");
+
   return (
     <div className="relative pt-[150px] pb-8 text-white w-full">
       <div className="max-w-5xl mx-auto px-6">
@@ -14,9 +17,9 @@ const About: React.FC = () => {
         {/* Bio section */}
         <section className="grid md:grid-cols-[1fr_auto] gap-12 items-center fade-up pb-4">
           <div>
-            <p className="text-xs uppercase tracking-[0.3em] text-accent/80 mb-3">Sobre mim</p>
+            <p className="text-xs uppercase tracking-[0.3em] text-accent/80 mb-3">{t("sectionLabel")}</p>
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
-              Saiba quem <span className="text-gradient">eu sou</span>
+              {t.rich("heading", { accent: (chunks) => <span className="text-gradient">{chunks}</span> })}
             </h1>
             <Aboutcard />
           </div>

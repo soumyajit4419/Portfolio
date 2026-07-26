@@ -1,15 +1,17 @@
 import React from "react";
+import { getTranslations } from "next-intl/server";
 import { AiFillGithub, AiFillInstagram } from "react-icons/ai";
 import { FaLinkedinIn } from "react-icons/fa";
 
-const Footer: React.FC = () => {
+const Footer: React.FC = async () => {
   const year = new Date().getFullYear();
+  const t = await getTranslations("Footer");
 
   return (
     <footer className="w-full border-t border-white/10 px-6 py-5 backdrop-blur-md bg-[#0d0b1e]/60 z-10">
       <div className="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-3 text-xs text-white/50">
         <span>
-          Desenvolvido por <span className="text-white/80">Alessandro Cardoso</span>
+          {t("developedBy")} <span className="text-white/80">Alessandro Cardoso</span>
         </span>
         <span>© {year} AC</span>
         <div className="flex items-center gap-4">

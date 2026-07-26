@@ -17,5 +17,88 @@
     "aboutMe": "Sobre mim",
     "findMe": "Me Encontre",
     "connectWithMe": "Fique à vontade para se <accent>conectar</accent> comigo"
+  },
+  "Home2": {
+    "sectionLabel": "Sobre mim",
+    "heading": "DEIXA EU <accent>ME APRESENTAR</accent>",
+    "paragraph1": "Sou um Desenvolvedor Web apaixonado por criar sistemas práticos e funcionais. Gosto de resolver problemas reais através do código, focando na construção de <api>APIs</api> e <automation>automação de comunicações</automation>, sempre buscando otimizar a experiência do usuário e a gestão de dados.",
+    "paragraph2": "Tenho experiência com <tech>Node.js, NestJS, React, Next.js, Python e C/C++</tech> — e gosto de trabalhar tanto no backend quanto no frontend.",
+    "paragraph3": "Minhas áreas de interesse incluem o desenvolvimento de <areas>Aplicações Web, Automação de Sistemas</areas> e integração de plataformas de comunicação como o WhatsApp."
+  },
+  "About": {
+    "sectionLabel": "Sobre mim",
+    "heading": "Saiba quem <accent>eu sou</accent>"
+  },
+  "AboutCard": {
+    "chipLocation": "📍 Caruaru, Pernambuco · Brasil",
+    "chipRole": "💼 Desenvolvedor Web",
+    "chipEducation": "🎓 Ciência da Computação",
+    "intro": "Além de programar, adoro fazer atividades que me mantêm criativo e inspirado:",
+    "hobbyCooking": "Cozinhar (especialmente doces e receitas na air fryer)",
+    "hobbyGaming": "Jogar videogame (Chrono Trigger, Undertale, Genshin Impact)",
+    "hobbyArt": "Apreciar arte (Van Gogh) e clássicos (De Volta para o Futuro)",
+    "quote": "Cristão por convicção, Dev por vocação.",
+    "quoteAuthor": "— Alessandro"
+  },
+  "Techstack": {
+    "label": "Stack",
+    "heading": "Minhas <accent>habilidades</accent>"
+  },
+  "Toolstack": {
+    "label": "Daily",
+    "heading": "<accent>Ferramentas</accent> que uso"
+  },
+  "Github": {
+    "label": "Atividade",
+    "heading": "Dias que <accent>Programo</accent>"
+  },
+  "Experience": {
+    "label": "Carreira",
+    "heading": "Minha <accent>Experiência</accent>",
+    "subtitle": "Trajetória profissional e marcos importantes"
+  },
+  "Resume": {
+    "downloadButton": "Baixar Currículo"
+  },
+  "Footer": {
+    "developedBy": "Desenvolvido por"
+  },
+  "Projects": {
+    "label": "Trabalhos",
+    "heading": "Meus <accent>projetos</accent> recentes",
+    "subtitle": "Aqui estão alguns projetos nos quais trabalhei recentemente."
+  },
+  "ProjectCards": {
+    "githubButton": "GitHub",
+    "blogButton": "Blog",
+    "viewButton": "Visualizar"
+  },
+  "GallifreyanPage": {
+    "label": "Projeto",
+    "heading": "O que é <accent>Gallifreyan</accent>?",
+    "paragraph1": "Gallifreyan é o sistema de escrita fictício do planeta natal do Doctor, na série de TV <em>Doctor Who</em>. Na ficção, é um alfabeto circular complexo, onde palavras inteiras são desenhadas dentro de círculos.",
+    "paragraph2": "A versão usada aqui é o <strong>Linear Gallifreyan</strong>, uma variação criada por fãs que simplifica o alfabeto circular original em um conjunto de símbolos lineares — um símbolo para cada letra, escritos em sequência como qualquer alfabeto latino. Isso torna possível \"traduzir\" texto normal para Gallifreyan apenas trocando a fonte usada para exibi-lo.",
+    "paragraph3": "Como ler: cada letra do alfabeto latino (A-Z), cada dígito (0-9) e alguns sinais de pontuação têm um símbolo correspondente na fonte. Não existe uma regra fonética diferente para ler — é uma substituição direta, letra por letra, então basta reconhecer a forma de cada símbolo.",
+    "fontNote": "Fonte usada: <strong>Linear Gallifreyan V3</strong> (arquivo local, ver <code>public/assets/gallifreyan</code>). Todos os créditos de design do alfabeto pertencem à comunidade de fãs que desenvolveu o sistema Linear Gallifreyan a partir do trabalho original de Loren Sherman para a BBC/Doctor Who.",
+    "goToTranslator": "Ir para o tradutor",
+    "goToAnki": "Ir para o deck de Anki",
+    "openTranslatorDedicated": "Abrir tradutor em uma página dedicada",
+    "openAnkiDedicated": "Abrir página dedicada do deck de Anki"
+  },
+  "GallifreyanTranslator": {
+    "label": "Projeto",
+    "heading": "Tradutor <accent>Gallifreyan</accent>",
+    "subtitle": "Digite um texto abaixo para ver como ele fica escrito com a fonte Linear Gallifreyan.",
+    "inputLabel": "Texto em português/inglês",
+    "placeholder": "Digite algo...",
+    "unsupportedWarning": "Caracteres sem símbolo correspondente foram ignorados:",
+    "resultLabel": "Resultado"
+  },
+  "GallifreyanAnki": {
+    "label": "Projeto",
+    "heading": "Deck de <accent>Anki</accent>",
+    "description": "Baixe um deck pronto para o <ankiLink>Anki</ankiLink> com o alfabeto Gallifreyan e algumas palavras comuns, para praticar a leitura e memorização dos símbolos.",
+    "downloadButton": "Baixar deck (.apkg)",
+    "comingSoon": "Em breve — o arquivo do deck ainda está sendo preparado."
   }
 }

@@ -1,6 +1,8 @@
 import React from "react";
+import { getLocale, getTranslations } from "next-intl/server";
 import ProjectCard from "./ProjectCards";
-import projectsData from "../../data/projects.json";
+import projectsPtBR from "../../data/projects.pt-BR.json";
+import projectsEn from "../../data/projects.en.json";
 
 const imageMap: Record<string, string> = {
   leaf: "/assets/Projects/leaf.png",
@@ -10,19 +12,27 @@ const imageMap: Record<string, string> = {
   gallifreyan: "/assets/Projects/gallifreyan.svg",
 };
 
-const projects = projectsData.map((p) => ({ ...p, imgPath: imageMap[p.imgKey] }));
+const dataByLocale = {
+  "pt-BR": projectsPtBR,
+  en: projectsEn,
+} as const;
 
-const Projects: React.FC = () => {
+const Projects: React.FC = async () => {
+  const locale = await getLocale();
+  const t = await getTranslations("Projects");
+  const projectsData = dataByLocale[locale as keyof typeof dataByLocale] ?? projectsPtBR;
+  const projects = projectsData.map((p) => ({ ...p, imgPath: imageMap[p.imgKey] }));
+
   return (
     <div className="relative w-full pt-[150px] pb-16">
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-14 fade-up">
-          <p className="text-xs uppercase tracking-[0.3em] text-accent/80 mb-3">Trabalhos</p>
+          <p className="text-xs uppercase tracking-[0.3em] text-accent/80 mb-3">{t("label")}</p>
           <h1 className="text-4xl md:text-5xl font-bold text-white">
-            Meus <span className="text-gradient">projetos</span> recentes
+            {t.rich("heading", { accent: (chunks) => <span className="text-gradient">{chunks}</span> })}
           </h1>
           <p className="mt-3 text-sm text-white/60 max-w-xl mx-auto">
-            Aqui estão alguns projetos nos quais trabalhei recentemente.
+            {t("subtitle")}
           </p>
         </div>
 

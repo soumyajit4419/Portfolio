@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
+import { useTranslations } from "next-intl";
 import { AiOutlineDownload } from "react-icons/ai";
 import { Document, Page, pdfjs } from "react-pdf";
 import "react-pdf/dist/Page/AnnotationLayer.css";
@@ -11,6 +12,7 @@ pdfjs.GlobalWorkerOptions.workerSrc = `//unpkg.com/pdfjs-dist@${pdfjs.version}/b
 const pdf = "/assets/Soumyajit_Behera.pdf";
 
 const ResumeNew: React.FC = () => {
+  const t = useTranslations("Resume");
   const [width, setWidth] = useState<number>(1200);
 
   useEffect(() => {
@@ -28,7 +30,7 @@ const ResumeNew: React.FC = () => {
             className="inline-flex items-center gap-1 bg-accent text-white no-underline py-1.5 px-6 rounded transition-colors duration-300 hover:bg-accent-dark max-w-[250px]"
           >
             <AiOutlineDownload className="inline-block" />
-            &nbsp;Baixar Currículo
+            &nbsp;{t("downloadButton")}
           </a>
         </div>
 
@@ -46,7 +48,7 @@ const ResumeNew: React.FC = () => {
             className="inline-flex items-center gap-1 bg-accent text-white no-underline py-1.5 px-6 rounded transition-colors duration-300 hover:bg-accent-dark max-w-[250px]"
           >
             <AiOutlineDownload className="inline-block" />
-            &nbsp;Baixar Currículo
+            &nbsp;{t("downloadButton")}
           </a>
         </div>
       </div>

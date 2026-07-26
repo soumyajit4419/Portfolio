@@ -1,7 +1,9 @@
 "use client";
 
 import React, { useRef, useEffect } from "react";
-import experienceData from "../../data/experience.json";
+import { useLocale } from "next-intl";
+import experiencePtBR from "../../data/experience.pt-BR.json";
+import experienceEn from "../../data/experience.en.json";
 
 interface ExperienceEntry {
   dateRange: string;
@@ -81,8 +83,14 @@ const TimelineItem: React.FC<{ entry: ExperienceEntry; index: number }> = ({
   );
 };
 
+const dataByLocale: Record<string, ExperienceEntry[]> = {
+  "pt-BR": experiencePtBR as ExperienceEntry[],
+  en: experienceEn as ExperienceEntry[],
+};
+
 const ExperienceTimeline: React.FC = () => {
-  const entries = experienceData as ExperienceEntry[];
+  const locale = useLocale();
+  const entries = dataByLocale[locale] ?? dataByLocale["pt-BR"];
 
   return (
     <div className="relative max-w-2xl mx-auto px-4">

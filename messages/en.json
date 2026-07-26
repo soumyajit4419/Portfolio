@@ -17,5 +17,88 @@
     "aboutMe": "About me",
     "findMe": "Find Me",
     "connectWithMe": "Feel free to <accent>connect</accent> with me"
+  },
+  "Home2": {
+    "sectionLabel": "About me",
+    "heading": "LET ME <accent>INTRODUCE MYSELF</accent>",
+    "paragraph1": "I'm a Web Developer passionate about building practical, functional systems. I enjoy solving real problems through code, focusing on building <api>APIs</api> and <automation>communication automation</automation>, always aiming to improve the user experience and data management.",
+    "paragraph2": "I have experience with <tech>Node.js, NestJS, React, Next.js, Python and C/C++</tech> — and enjoy working on both backend and frontend.",
+    "paragraph3": "My areas of interest include building <areas>Web Applications, System Automation</areas>, and integrating communication platforms like WhatsApp."
+  },
+  "About": {
+    "sectionLabel": "About me",
+    "heading": "Get to know <accent>who I am</accent>"
+  },
+  "AboutCard": {
+    "chipLocation": "📍 Caruaru, Pernambuco · Brazil",
+    "chipRole": "💼 Web Developer",
+    "chipEducation": "🎓 Computer Science",
+    "intro": "Besides coding, I love doing activities that keep me creative and inspired:",
+    "hobbyCooking": "Cooking (especially desserts and air fryer recipes)",
+    "hobbyGaming": "Playing video games (Chrono Trigger, Undertale, Genshin Impact)",
+    "hobbyArt": "Enjoying art (Van Gogh) and classics (Back to the Future)",
+    "quote": "Christian by conviction, Dev by vocation.",
+    "quoteAuthor": "— Alessandro"
+  },
+  "Techstack": {
+    "label": "Stack",
+    "heading": "My <accent>skills</accent>"
+  },
+  "Toolstack": {
+    "label": "Daily",
+    "heading": "<accent>Tools</accent> I use"
+  },
+  "Github": {
+    "label": "Activity",
+    "heading": "Days I <accent>Code</accent>"
+  },
+  "Experience": {
+    "label": "Career",
+    "heading": "My <accent>Experience</accent>",
+    "subtitle": "Professional journey and key milestones"
+  },
+  "Resume": {
+    "downloadButton": "Download Resume"
+  },
+  "Footer": {
+    "developedBy": "Developed by"
+  },
+  "Projects": {
+    "label": "Work",
+    "heading": "My recent <accent>projects</accent>",
+    "subtitle": "Here are some projects I've worked on recently."
+  },
+  "ProjectCards": {
+    "githubButton": "GitHub",
+    "blogButton": "Blog",
+    "viewButton": "View"
+  },
+  "GallifreyanPage": {
+    "label": "Project",
+    "heading": "What is <accent>Gallifreyan</accent>?",
+    "paragraph1": "Gallifreyan is the fictional writing system of the Doctor's home planet, from the TV series <em>Doctor Who</em>. In the fiction, it's a complex circular alphabet, where whole words are drawn inside circles.",
+    "paragraph2": "The version used here is <strong>Linear Gallifreyan</strong>, a fan-made variation that simplifies the original circular alphabet into a set of linear symbols — one symbol per letter, written in sequence like any Latin alphabet. That makes it possible to \"translate\" normal text into Gallifreyan just by swapping the font used to display it.",
+    "paragraph3": "How to read it: every letter of the Latin alphabet (A-Z), every digit (0-9), and a few punctuation marks have a corresponding symbol in the font. There's no separate phonetic rule to learn — it's a direct, letter-by-letter substitution, so you just need to recognize each symbol's shape.",
+    "fontNote": "Font used: <strong>Linear Gallifreyan V3</strong> (local file, see <code>public/assets/gallifreyan</code>). All design credit for the alphabet belongs to the fan community that developed the Linear Gallifreyan system from Loren Sherman's original work for the BBC/Doctor Who.",
+    "goToTranslator": "Go to the translator",
+    "goToAnki": "Go to the Anki deck",
+    "openTranslatorDedicated": "Open the translator in a dedicated page",
+    "openAnkiDedicated": "Open the dedicated Anki deck page"
+  },
+  "GallifreyanTranslator": {
+    "label": "Project",
+    "heading": "<accent>Gallifreyan</accent> Translator",
+    "subtitle": "Type some text below to see how it looks written with the Linear Gallifreyan font.",
+    "inputLabel": "Text in Portuguese/English",
+    "placeholder": "Type something...",
+    "unsupportedWarning": "Characters without a matching symbol were skipped:",
+    "resultLabel": "Result"
+  },
+  "GallifreyanAnki": {
+    "label": "Project",
+    "heading": "<accent>Anki</accent> Deck",
+    "description": "Download a ready-made deck for <ankiLink>Anki</ankiLink> with the Gallifreyan alphabet and some common words, to practice reading and memorizing the symbols.",
+    "downloadButton": "Download deck (.apkg)",
+    "comingSoon": "Coming soon — the deck file is still being prepared."
   }
 }

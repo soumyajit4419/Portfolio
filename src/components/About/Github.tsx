@@ -1,15 +1,18 @@
 "use client";
 
 import React from "react";
+import { useTranslations } from "next-intl";
 import GitHubCalendar from "react-github-calendar";
 
 const Github: React.FC = () => {
+  const t = useTranslations("Github");
+
   return (
     <div className="flex flex-wrap justify-center pb-8 text-white">
       <div className="w-full text-center mb-6">
-        <p className="text-xs uppercase tracking-[0.3em] text-accent/80 mb-3">Atividade</p>
+        <p className="text-xs uppercase tracking-[0.3em] text-accent/80 mb-3">{t("label")}</p>
         <h2 className="text-3xl md:text-4xl font-bold">
-          Dias que <span className="text-gradient">Programo</span>
+          {t.rich("heading", { accent: (chunks) => <span className="text-gradient">{chunks}</span> })}
         </h2>
       </div>
       <GitHubCalendar

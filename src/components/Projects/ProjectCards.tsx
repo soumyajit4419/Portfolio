@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useRef, useEffect } from "react";
+import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { CgWebsite } from "react-icons/cg";
 import { BsGithub } from "react-icons/bs";
@@ -26,6 +27,7 @@ const ProjectCards: React.FC<ProjectCardsProps> = ({
   internalLink,
   tags = [],
 }) => {
+  const t = useTranslations("ProjectCards");
   const cardRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -89,7 +91,7 @@ const ProjectCards: React.FC<ProjectCardsProps> = ({
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/15 text-accent border border-accent/40 hover:bg-accent/25 text-sm transition-all no-underline"
             >
               <BsGithub />
-              {isBlog ? "Blog" : "GitHub"}
+              {isBlog ? t("blogButton") : t("githubButton")}
             </a>
           )}
           {!isBlog && demoLink && (
@@ -100,7 +102,7 @@ const ProjectCards: React.FC<ProjectCardsProps> = ({
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/15 text-accent border border-accent/40 hover:bg-accent/25 text-sm transition-all no-underline"
             >
               <CgWebsite />
-              Visualizar
+              {t("viewButton")}
             </a>
           )}
           {!isBlog && internalLink && (
@@ -109,7 +111,7 @@ const ProjectCards: React.FC<ProjectCardsProps> = ({
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/15 text-accent border border-accent/40 hover:bg-accent/25 text-sm transition-all no-underline"
             >
               <CgWebsite />
-              Visualizar
+              {t("viewButton")}
             </Link>
           )}
         </div>

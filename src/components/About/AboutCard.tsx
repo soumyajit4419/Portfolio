@@ -1,36 +1,39 @@
 import React from "react";
+import { useTranslations } from "next-intl";
 
 const AboutCard: React.FC = () => {
+  const t = useTranslations("AboutCard");
+
   return (
     <div className="text-white">
       <div className="flex flex-wrap gap-2 mb-6">
-        <span className="chip">📍 Caruaru, Pernambuco · Brasil</span>
-        <span className="chip">💼 Desenvolvedor Web</span>
-        <span className="chip">🎓 Ciência da Computação</span>
+        <span className="chip">{t("chipLocation")}</span>
+        <span className="chip">{t("chipRole")}</span>
+        <span className="chip">{t("chipEducation")}</span>
       </div>
 
       <p className="text-white/80 text-[15px] leading-relaxed mb-4">
-        Além de programar, adoro fazer atividades que me mantêm criativo e inspirado:
+        {t("intro")}
       </p>
 
       <ul className="space-y-2.5 mb-6 list-none p-0">
         <li className="flex items-start gap-3 text-white/80 text-sm">
           <span>🍰</span>
-          Cozinhar (especialmente doces e receitas na air fryer)
+          {t("hobbyCooking")}
         </li>
         <li className="flex items-start gap-3 text-white/80 text-sm">
           <span>🎮</span>
-          Jogar videogame (Chrono Trigger, Undertale, Genshin Impact)
+          {t("hobbyGaming")}
         </li>
         <li className="flex items-start gap-3 text-white/80 text-sm">
           <span>🎨</span>
-          Apreciar arte (Van Gogh) e clássicos (De Volta para o Futuro)
+          {t("hobbyArt")}
         </li>
       </ul>
 
       <blockquote className="pl-4 border-l-2 border-accent italic text-accent text-sm">
-        "Cristão por convicção, Dev por vocação."
-        <footer className="text-white/40 not-italic mt-1 text-xs">— Alessandro</footer>
+        &quot;{t("quote")}&quot;
+        <footer className="text-white/40 not-italic mt-1 text-xs">{t("quoteAuthor")}</footer>
       </blockquote>
     </div>
   );
