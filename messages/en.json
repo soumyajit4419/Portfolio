@@ -16,7 +16,18 @@
     "viewProjects": "View Projects",
     "aboutMe": "About me",
     "findMe": "Find Me",
-    "connectWithMe": "Feel free to <accent>connect</accent> with me"
+    "connectWithMe": "Feel free to <accent>connect</accent> with me",
+    "typewriterStrings": [
+      "Full Stack Web Developer",
+      "Solutions Architect in TypeScript and Node.js",
+      "Christian by conviction",
+      "Artificial Intelligence enthusiast",
+      "Time travel specialist",
+      "Bachelor's in Computer Science",
+      "Achievement hunter in retro games",
+      "Master of exact cooking measurements",
+      "Creator of solutions that make everyday life easier"
+    ]
   },
   "Home2": {
     "sectionLabel": "About me",
@@ -76,10 +87,12 @@
   "GallifreyanPage": {
     "label": "Project",
     "heading": "What is <accent>Gallifreyan</accent>?",
-    "paragraph1": "Gallifreyan is the fictional writing system of the Doctor's home planet, from the TV series <em>Doctor Who</em>. In the fiction, it's a complex circular alphabet, where whole words are drawn inside circles.",
-    "paragraph2": "The version used here is <strong>Linear Gallifreyan</strong>, a fan-made variation that simplifies the original circular alphabet into a set of linear symbols — one symbol per letter, written in sequence like any Latin alphabet. That makes it possible to \"translate\" normal text into Gallifreyan just by swapping the font used to display it.",
-    "paragraph3": "How to read it: every letter of the Latin alphabet (A-Z), every digit (0-9), and a few punctuation marks have a corresponding symbol in the font. There's no separate phonetic rule to learn — it's a direct, letter-by-letter substitution, so you just need to recognize each symbol's shape.",
-    "fontNote": "Font used: <strong>Linear Gallifreyan V3</strong> (local file, see <code>public/assets/gallifreyan</code>). All design credit for the alphabet belongs to the fan community that developed the Linear Gallifreyan system from Loren Sherman's original work for the BBC/Doctor Who.",
+    "paragraph1": "Gallifreyan is the made-up writing system from the Doctor's home planet in <em>Doctor Who</em>. For most of the show, up through the Fifteenth Doctor, those circular symbols on screen didn't really mean anything. They were just decoration, no actual rules behind them. That changed with a prop made for the Fifteenth Doctor's sonic screwdriver, which used a script pretty close to a real, rule-based Gallifreyan to spell out an actual sentence.",
+    "paragraph1b": "The Gallifreyan most fans use these days, including the one on that screwdriver, comes from <strong>Sherman's Gallifreyan</strong>, a fan-made system created by artist <shermanLink>Loren Sherman</shermanLink> back in 2011. Unlike the show's decoration, Sherman actually built real rules for it: a full circular alphabet where you nest letters inside circles to spell words, and it can genuinely be read and written.",
+    "paragraph2": "The version used here is <strong>Linear Gallifreyan</strong>, a fan adaptation of Sherman's circular alphabet. Instead of nesting letters inside circles, it lines up one symbol per letter, just like our regular alphabet. That's what makes it possible to \"translate\" text into Gallifreyan simply by swapping the font.",
+    "paragraph3": "How to read it: every letter (A-Z), every digit (0-9), and a few punctuation marks each get their own symbol in the font. There's no phonetic rule to memorize, it's just a straight letter-by-letter swap, so you only need to recognize each symbol's shape. One extra detail: lowercase vowels connect to the consonant right before them, while capital letters and capital vowels stand on their own and don't connect to anything.",
+    "fontNote": "Font used: <strong>Linear Gallifreyan V3</strong>, which is itself based on a Gallifreyan font originally made by reddit user <nihilLink>Nihil_427</nihilLink> and published on itch.io. All credit for the alphabet design goes to <shermanLink>Loren Sherman</shermanLink> and the fan community that adapted his circular system into this linear version.",
+    "downloadFont": "Download the font (.ttf)",
     "goToTranslator": "Go to the translator",
     "goToAnki": "Go to the Anki deck",
     "openTranslatorDedicated": "Open the translator in a dedicated page",
@@ -89,7 +102,7 @@
     "label": "Project",
     "heading": "<accent>Gallifreyan</accent> Translator",
     "subtitle": "Type some text below to see how it looks written with the Linear Gallifreyan font.",
-    "inputLabel": "Text in Portuguese/English",
+    "inputLabel": "Regular text",
     "placeholder": "Type something...",
     "unsupportedWarning": "Characters without a matching symbol were skipped:",
     "resultLabel": "Result"

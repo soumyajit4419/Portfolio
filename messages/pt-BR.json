@@ -16,7 +16,18 @@
     "viewProjects": "Ver Projetos",
     "aboutMe": "Sobre mim",
     "findMe": "Me Encontre",
-    "connectWithMe": "Fique à vontade para se <accent>conectar</accent> comigo"
+    "connectWithMe": "Fique à vontade para se <accent>conectar</accent> comigo",
+    "typewriterStrings": [
+      "Desenvolvedor Web Full Stack",
+      "Arquiteto de soluções em TypeScript e Node.js",
+      "Cristão por convicção",
+      "Entusiasta de Inteligência Artificial",
+      "Especialista em viagem no tempo",
+      "Bacharel em Ciência da Computação",
+      "Caçador de conquistas em jogos retrô",
+      "Mestre das medidas culinárias exatas",
+      "Criador de soluções que facilitam o dia a dia"
+    ]
   },
   "Home2": {
     "sectionLabel": "Sobre mim",
@@ -76,10 +87,12 @@
   "GallifreyanPage": {
     "label": "Projeto",
     "heading": "O que é <accent>Gallifreyan</accent>?",
-    "paragraph1": "Gallifreyan é o sistema de escrita fictício do planeta natal do Doctor, na série de TV <em>Doctor Who</em>. Na ficção, é um alfabeto circular complexo, onde palavras inteiras são desenhadas dentro de círculos.",
-    "paragraph2": "A versão usada aqui é o <strong>Linear Gallifreyan</strong>, uma variação criada por fãs que simplifica o alfabeto circular original em um conjunto de símbolos lineares — um símbolo para cada letra, escritos em sequência como qualquer alfabeto latino. Isso torna possível \"traduzir\" texto normal para Gallifreyan apenas trocando a fonte usada para exibi-lo.",
-    "paragraph3": "Como ler: cada letra do alfabeto latino (A-Z), cada dígito (0-9) e alguns sinais de pontuação têm um símbolo correspondente na fonte. Não existe uma regra fonética diferente para ler — é uma substituição direta, letra por letra, então basta reconhecer a forma de cada símbolo.",
-    "fontNote": "Fonte usada: <strong>Linear Gallifreyan V3</strong> (arquivo local, ver <code>public/assets/gallifreyan</code>). Todos os créditos de design do alfabeto pertencem à comunidade de fãs que desenvolveu o sistema Linear Gallifreyan a partir do trabalho original de Loren Sherman para a BBC/Doctor Who.",
+    "paragraph1": "Gallifreyan é o sistema de escrita inventado do planeta natal do Doctor, na série <em>Doctor Who</em>. Durante boa parte da série, até a era do Décimo Quinto Doctor, aqueles símbolos circulares na tela não significavam nada de verdade. Era só decoração, sem regra nenhuma por trás. Isso mudou com um adereço feito para a chave de fenda sônica do Décimo Quinto Doctor, que usou uma escrita bem parecida com um Gallifreyan real, com regras, para escrever uma frase de verdade.",
+    "paragraph1b": "O Gallifreyan que a maioria dos fãs usa hoje em dia, incluindo esse da chave de fenda, vem do <strong>Sherman's Gallifreyan</strong>, um sistema criado por fãs pela artista <shermanLink>Loren Sherman</shermanLink> lá em 2011. Diferente da decoração da série, Sherman realmente criou regras pra valer: um alfabeto circular completo, onde você encaixa letras dentro de círculos pra formar palavras, e que dá pra ler e escrever de verdade.",
+    "paragraph2": "A versão usada aqui é o <strong>Linear Gallifreyan</strong>, uma adaptação feita por fãs a partir do alfabeto circular de Sherman. Em vez de encaixar letras dentro de círculos, essa versão coloca um símbolo por letra em linha reta, igual ao nosso alfabeto normal. É isso que torna possível \"traduzir\" texto pra Gallifreyan só trocando a fonte.",
+    "paragraph3": "Como ler: cada letra (A-Z), cada dígito (0-9) e alguns sinais de pontuação têm seu próprio símbolo na fonte. Não tem regra fonética pra decorar, é só uma troca direta letra por letra, então basta reconhecer a forma de cada símbolo. Um detalhe a mais: vogais minúsculas se conectam com a consoante anterior, enquanto letras maiúsculas e vogais maiúsculas ficam soltas e não se conectam com nada.",
+    "fontNote": "Fonte usada: <strong>Linear Gallifreyan V3</strong>, que por sua vez é baseada em uma fonte Gallifreyan feita originalmente pelo usuário do reddit <nihilLink>Nihil_427</nihilLink> e publicada no itch.io. Todo o crédito pelo design do alfabeto vai para <shermanLink>Loren Sherman</shermanLink> e a comunidade de fãs que adaptou o sistema circular dele pra essa versão linear.",
+    "downloadFont": "Baixar a fonte (.ttf)",
     "goToTranslator": "Ir para o tradutor",
     "goToAnki": "Ir para o deck de Anki",
     "openTranslatorDedicated": "Abrir tradutor em uma página dedicada",
@@ -89,7 +102,7 @@
     "label": "Projeto",
     "heading": "Tradutor <accent>Gallifreyan</accent>",
     "subtitle": "Digite um texto abaixo para ver como ele fica escrito com a fonte Linear Gallifreyan.",
-    "inputLabel": "Texto em português/inglês",
+    "inputLabel": "Texto comum",
     "placeholder": "Digite algo...",
     "unsupportedWarning": "Caracteres sem símbolo correspondente foram ignorados:",
     "resultLabel": "Resultado"

@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import GallifreyanTranslator from "@/components/Gallifreyan/GallifreyanTranslator";
@@ -12,6 +13,28 @@ export default async function GallifreyanPage({
   setRequestLocale(locale);
   const t = await getTranslations("GallifreyanPage");
 
+  const shermanLink = (chunks: ReactNode) => (
+    <a
+      href="https://shermansplanet.com/gallifreyan/"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-accent underline underline-offset-4 hover:text-accent/80"
+    >
+      {chunks}
+    </a>
+  );
+
+  const nihilLink = (chunks: ReactNode) => (
+    <a
+      href="https://www.reddit.com/r/gallifreyan/comments/1tu1bq0/i_published_two_fonts_on_itchio/"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-accent underline underline-offset-4 hover:text-accent/80"
+    >
+      {chunks}
+    </a>
+  );
+
   return (
     <div className="relative pt-[150px] pb-16 text-white w-full">
       <div className="max-w-3xl mx-auto px-6">
@@ -25,6 +48,12 @@ export default async function GallifreyanPage({
         <div className="space-y-6 text-white/80 leading-relaxed fade-up">
           <p>{t.rich("paragraph1", { em: (chunks) => <em>{chunks}</em> })}</p>
           <p>
+            {t.rich("paragraph1b", {
+              strong: (chunks) => <strong className="text-white">{chunks}</strong>,
+              shermanLink,
+            })}
+          </p>
+          <p>
             {t.rich("paragraph2", { strong: (chunks) => <strong className="text-white">{chunks}</strong> })}
           </p>
           <p>{t("paragraph3")}</p>
@@ -33,9 +62,17 @@ export default async function GallifreyanPage({
             <p className="text-sm text-white/70">
               {t.rich("fontNote", {
                 strong: (chunks) => <span className="text-white">{chunks}</span>,
-                code: (chunks) => <code className="text-accent/90">{chunks}</code>,
+                shermanLink,
+                nihilLink,
               })}
             </p>
+            <a
+              href="/assets/gallifreyan/Linear_Gallifreyan_V3.ttf"
+              download
+              className="mt-4 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/15 text-accent border border-accent/40 hover:bg-accent/25 text-xs transition-all no-underline"
+            >
+              {t("downloadFont")}
+            </a>
           </div>
         </div>
 

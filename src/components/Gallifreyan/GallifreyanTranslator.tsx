@@ -50,9 +50,9 @@ export default function GallifreyanTranslator({ heading = true }: GallifreyanTra
 
         <div className="mt-8">
           <p className="text-sm text-white/70 mb-2">{t("resultLabel")}</p>
-          <div className="min-h-[120px] rounded-2xl border border-accent/30 bg-accent/5 p-6 flex items-center">
+          <div className="min-h-[120px] w-full max-w-full rounded-2xl border border-accent/30 bg-accent/5 p-6 flex items-center overflow-hidden">
             <p
-              className="font-[family-name:var(--font-gallifreyan)] text-3xl md:text-4xl break-words text-accent"
+              className="font-[family-name:var(--font-gallifreyan)] text-3xl md:text-4xl text-accent w-full min-w-0 break-all whitespace-pre-wrap"
               aria-label={text || undefined}
             >
               {text || " "}
