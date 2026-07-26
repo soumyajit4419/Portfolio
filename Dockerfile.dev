@@ -1,0 +1,16 @@
+# DEV DOCKERFILE — do not use in production
+# Source code is mounted as a volume by docker-compose.dev.yml for hot reload
+FROM node:20-alpine
+
+RUN apk add --no-cache libc6-compat
+
+WORKDIR /app
+
+COPY package*.json ./
+RUN npm config set fetch-retries 5 && \
+    npm config set fetch-retry-mintimeout 20000 && \
+    npm config set fetch-retry-maxtimeout 120000 && \
+    npm ci
+
+# Source is NOT copied here — it will be bind-mounted at runtime.
+CMD ["npx", "next", "dev", "-H", "0.0.0.0"]
