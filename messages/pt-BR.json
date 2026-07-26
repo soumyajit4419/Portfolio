@@ -1,0 +1,21 @@
+{
+  "Navbar": {
+    "home": "Início",
+    "about": "Sobre",
+    "projects": "Projetos",
+    "experience": "Experiência",
+    "toggleNav": "Alternar navegação",
+    "language": "Idioma"
+  },
+  "Home": {
+    "availableForProjects": "Disponível para projetos",
+    "hello": "Olá!",
+    "iAm": "EU SOU",
+    "name": "ALESSANDRO CARDOSO",
+    "alsoKnownAs": "Também conhecido como",
+    "viewProjects": "Ver Projetos",
+    "aboutMe": "Sobre mim",
+    "findMe": "Me Encontre",
+    "connectWithMe": "Fique à vontade para se <accent>conectar</accent> comigo"
+  }
+}

@@ -1,24 +1,26 @@
 "use client";
 
 import React, { useState } from "react";
-import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { useLocale, useTranslations } from "next-intl";
+import { Link, usePathname } from "@/i18n/navigation";
 import { CgGitFork } from "react-icons/cg";
 import { AiFillStar, AiOutlineHome, AiOutlineFundProjectionScreen, AiOutlineUser } from "react-icons/ai";
 import { MdWorkOutline } from "react-icons/md";
 import { BsStars } from "react-icons/bs";
 
-const navItems = [
-  { href: "/", label: "Início", icon: AiOutlineHome, end: true },
-  { href: "/about", label: "Sobre", icon: AiOutlineUser, end: false },
-  { href: "/project", label: "Projetos", icon: AiOutlineFundProjectionScreen, end: false },
-  { href: "/experience", label: "Experiência", icon: MdWorkOutline, end: false },
-];
-
 const NavBar: React.FC = () => {
   const [expand, setExpand] = useState(false);
   const pathname = usePathname();
+  const locale = useLocale();
+  const t = useTranslations("Navbar");
   const closeNav = () => setExpand(false);
+
+  const navItems = [
+    { href: "/", label: t("home"), icon: AiOutlineHome, end: true },
+    { href: "/about", label: t("about"), icon: AiOutlineUser, end: false },
+    { href: "/project", label: t("projects"), icon: AiOutlineFundProjectionScreen, end: false },
+    { href: "/experience", label: t("experience"), icon: MdWorkOutline, end: false },
+  ];
 
   const isActive = (href: string, end: boolean) =>
     end ? pathname === href : pathname === href || pathname.startsWith(href + "/");
@@ -52,22 +54,42 @@ const NavBar: React.FC = () => {
           ))}
         </div>
 
-        {/* GitHub star button (desktop) */}
-        <a
-          href="https://github.com/Pelezi"
-          target="_blank"
-          rel="noreferrer"
-          className="hidden md:flex items-center gap-1.5 text-xs px-3 py-1.5 rounded-full border border-accent/40 bg-accent/10 text-accent hover:bg-accent/20 transition-colors no-underline"
-        >
-          <CgGitFork className="text-sm" />
-          <AiFillStar className="text-sm" />
-        </a>
+        <div className="hidden md:flex items-center gap-2">
+          {/* Language switcher (desktop) */}
+          <div className="flex items-center gap-1 rounded-full border border-white/10 bg-white/5 px-1 py-1" aria-label={t("language")}>
+            {(["pt-BR", "en"] as const).map((loc) => (
+              <Link
+                key={loc}
+                href={pathname}
+                locale={loc}
+                className={`px-2.5 py-1 rounded-full text-[11px] uppercase no-underline transition-all ${
+                  locale === loc
+                    ? "text-white bg-accent"
+                    : "text-white/60 hover:text-white hover:bg-accent/10"
+                }`}
+              >
+                {loc === "pt-BR" ? "PT" : "EN"}
+              </Link>
+            ))}
+          </div>
+
+          {/* GitHub star button (desktop) */}
+          <a
+            href="https://github.com/Pelezi"
+            target="_blank"
+            rel="noreferrer"
+            className="flex items-center gap-1.5 text-xs px-3 py-1.5 rounded-full border border-accent/40 bg-accent/10 text-accent hover:bg-accent/20 transition-colors no-underline"
+          >
+            <CgGitFork className="text-sm" />
+            <AiFillStar className="text-sm" />
+          </a>
+        </div>
 
         {/* Hamburger (mobile) */}
         <button
           className="md:hidden relative bg-transparent border-transparent p-2 focus:outline-none"
           onClick={() => setExpand(!expand)}
-          aria-label="Toggle navigation"
+          aria-label={t("toggleNav")}
         >
           <span className={`block bg-accent h-0.5 w-7 transition-all duration-300 ${expand ? "absolute left-3 top-2.5 rotate-[135deg]" : "mb-1.5"}`} />
           <span className={`block bg-accent h-0.5 w-7 transition-all duration-300 ${expand ? "invisible" : "mb-1.5"}`} />
@@ -95,7 +117,24 @@ const NavBar: React.FC = () => {
                 </Link>
               </li>
             ))}
-            <li className="mt-1 px-4">
+            <li className="mt-1 px-4 flex items-center gap-2">
+              <div className="flex items-center gap-1 rounded-full border border-white/10 bg-white/5 px-1 py-1" aria-label={t("language")}>
+                {(["pt-BR", "en"] as const).map((loc) => (
+                  <Link
+                    key={loc}
+                    href={pathname}
+                    locale={loc}
+                    onClick={closeNav}
+                    className={`px-2.5 py-1 rounded-full text-[11px] uppercase no-underline transition-all ${
+                      locale === loc
+                        ? "text-white bg-accent"
+                        : "text-white/60 hover:text-white hover:bg-accent/10"
+                    }`}
+                  >
+                    {loc === "pt-BR" ? "PT" : "EN"}
+                  </Link>
+                ))}
+              </div>
               <a
                 href="https://github.com/Pelezi"
                 target="_blank"

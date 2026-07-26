@@ -1,8 +1,9 @@
 "use client";
 
 import React, { useCallback, useEffect, useRef } from "react";
+import { useTranslations } from "next-intl";
 import PeleziLogo from "@/components/PeleziLogo";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import Home2 from "./Home2";
 import Type from "./Type";
 import {
@@ -24,6 +25,7 @@ const LETTER_GROUPS: Record<Exclude<LogoLetter, null>, string[]> = {
 };
 
 const Home: React.FC = () => {
+  const t = useTranslations("Home");
   const logoWrapperRef = useRef<HTMLDivElement>(null);
   const letterLabelRef = useRef<HTMLSpanElement>(null);
 
@@ -198,24 +200,24 @@ const Home: React.FC = () => {
             <div className="w-full md:w-[45%] shrink-0">
               <span className="inline-flex items-center gap-2 text-xs px-3 py-1.5 rounded-full border border-accent/30 bg-accent/10 text-accent/90 mb-5 fade-up">
                 <span className="w-1.5 h-1.5 rounded-full bg-accent animate-pulse" />
-                Disponível para projetos
+                {t("availableForProjects")}
               </span>
 
               <h1 className="text-[2em] pb-3 fade-up" style={{ animationDelay: "80ms" }}>
-                Olá!{" "}
+                {t("hello")}{" "}
                 <span className="animate-wave inline-block origin-[70%_70%]" role="img" aria-labelledby="wave">
                   👋🏻
                 </span>
               </h1>
 
               <h1 className="text-4xl md:text-6xl font-bold leading-tight fade-up" style={{ animationDelay: "160ms" }}>
-                EU SOU{" "}
+                {t("iAm")}{" "}
                 <br className="hidden md:block" />
-                <span className="text-gradient">ALESSANDRO CARDOSO</span>
+                <span className="text-gradient">{t("name")}</span>
               </h1>
 
               <p className="mt-4 text-white/70 text-base fade-up" style={{ animationDelay: "240ms" }}>
-                Também conhecido como{" "}
+                {t("alsoKnownAs")}{" "}
                 <span
                   className="text-accent cursor-pointer transition-all duration-100 hover:drop-shadow-[0_0_6px_rgba(99,102,241,0.9)]"
                   onMouseEnter={() => setActiveDirect("ALL")}
@@ -234,13 +236,13 @@ const Home: React.FC = () => {
                   href="/project"
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-accent text-white text-sm font-medium shadow-[0_10px_30px_-10px_rgba(99,102,241,0.7)] hover:shadow-[0_15px_40px_-10px_rgba(99,102,241,0.9)] transition-all hover:-translate-y-0.5 no-underline"
                 >
-                  Ver Projetos <BsArrowRight />
+                  {t("viewProjects")} <BsArrowRight />
                 </Link>
                 <Link
                   href="/about"
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-white/15 bg-white/5 text-white text-sm hover:bg-white/10 transition-all no-underline"
                 >
-                  Sobre mim
+                  {t("aboutMe")}
                 </Link>
               </div>
             </div>
@@ -365,9 +367,11 @@ const Home: React.FC = () => {
       <Home2 />
 
       <div className="w-full px-6 py-14 text-center">
-        <p className="text-xs uppercase tracking-[0.3em] text-white/50">Me Encontre</p>
+        <p className="text-xs uppercase tracking-[0.3em] text-white/50">{t("findMe")}</p>
         <p className="mt-3 text-sm text-white/80">
-          Fique à vontade para se <span className="text-accent">conectar</span> comigo
+          {t.rich("connectWithMe", {
+            accent: (chunks) => <span className="text-accent">{chunks}</span>,
+          })}
         </p>
         <div className="mt-5 flex items-center justify-center gap-3">
           <a

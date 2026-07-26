@@ -7,6 +7,7 @@ const imageMap: Record<string, string> = {
   editor: "/assets/Projects/codeEditor.png",
   chatify: "/assets/Projects/chatify.png",
   bitsOfCode: "/assets/Projects/blog.png",
+  gallifreyan: "/assets/Projects/gallifreyan.svg",
 };
 
 const projects = projectsData.map((p) => ({ ...p, imgPath: imageMap[p.imgKey] }));
@@ -35,6 +36,7 @@ const Projects: React.FC = () => {
                 description={p.description}
                 demoLink={"demoLink" in p ? p.demoLink : undefined}
                 ghLink={"ghLink" in p ? p.ghLink : undefined}
+                internalLink={"internalLink" in p ? p.internalLink : undefined}
                 tags={p.tags}
               />
             </div>

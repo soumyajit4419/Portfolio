@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useRef, useEffect } from "react";
+import { Link } from "@/i18n/navigation";
 import { CgWebsite } from "react-icons/cg";
 import { BsGithub } from "react-icons/bs";
 
@@ -11,6 +12,7 @@ interface ProjectCardsProps {
   ghLink?: string;
   isBlog: boolean;
   demoLink?: string;
+  internalLink?: string;
   tags?: string[];
 }
 
@@ -21,6 +23,7 @@ const ProjectCards: React.FC<ProjectCardsProps> = ({
   ghLink,
   isBlog,
   demoLink,
+  internalLink,
   tags = [],
 }) => {
   const cardRef = useRef<HTMLDivElement>(null);
@@ -99,6 +102,15 @@ const ProjectCards: React.FC<ProjectCardsProps> = ({
               <CgWebsite />
               Visualizar
             </a>
+          )}
+          {!isBlog && internalLink && (
+            <Link
+              href={internalLink}
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/15 text-accent border border-accent/40 hover:bg-accent/25 text-sm transition-all no-underline"
+            >
+              <CgWebsite />
+              Visualizar
+            </Link>
           )}
         </div>
       </div>

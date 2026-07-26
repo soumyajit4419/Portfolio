@@ -21,6 +21,13 @@
     "tags": ["Node.js", "WhatsApp API"]
   },
   {
+    "imgKey": "gallifreyan",
+    "title": "Gallifreyan",
+    "description": "Um tradutor de texto para Gallifreyan, o alfabeto fictício da série Doctor Who. Inclui uma página explicando como ler o alfabeto e um deck de Anki para praticar.",
+    "internalLink": "/project/gallifreyan",
+    "tags": ["Next.js", "TypeScript"]
+  },
+  {
     "imgKey": "leaf",
     "title": "obs-holyrics-plugin-finder",
     "description": "Desenvolvimento e configuração de um plugin em C++ utilizando CMake para o ambiente de build. Um projeto que demonstra habilidades em desenvolvimento de baixo nível e configuração de ferramentas de build.",

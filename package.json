@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "next": "16.0.10",
+    "next-intl": "^4.13.4",
     "react": "19.2.0",
     "react-dom": "19.2.0",
     "react-github-calendar": "^4.4.2",

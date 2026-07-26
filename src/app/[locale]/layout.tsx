@@ -1,11 +1,15 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, JetBrains_Mono } from "next/font/google";
+import { NextIntlClientProvider, hasLocale } from "next-intl";
+import { setRequestLocale } from "next-intl/server";
+import { notFound } from "next/navigation";
+import { routing } from "@/i18n/routing";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Background from "@/components/Background";
 import ScrollToTop from "@/components/ScrollToTop";
 import PreloaderGate from "@/components/PreloaderGate";
-import "./globals.css";
+import "../globals.css";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -35,21 +39,35 @@ export const metadata: Metadata = {
   manifest: "/favicon/site.webmanifest",
 };
 
-export default function RootLayout({
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
+export default async function RootLayout({
   children,
+  params,
 }: {
   children: React.ReactNode;
+  params: Promise<{ locale: string }>;
 }) {
+  const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) {
+    notFound();
+  }
+  setRequestLocale(locale);
+
   return (
-    <html lang="pt-BR" className={`${spaceGrotesk.variable} ${jetbrainsMono.variable}`}>
+    <html lang={locale} className={`${spaceGrotesk.variable} ${jetbrainsMono.variable}`}>
       <body>
-        <Background />
-        <PreloaderGate>
-          <Navbar />
-          <ScrollToTop />
-          <main>{children}</main>
-          <Footer />
-        </PreloaderGate>
+        <NextIntlClientProvider>
+          <Background />
+          <PreloaderGate>
+            <Navbar />
+            <ScrollToTop />
+            <main>{children}</main>
+            <Footer />
+          </PreloaderGate>
+        </NextIntlClientProvider>
       </body>
     </html>
   );
