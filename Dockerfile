@@ -15,6 +15,11 @@ COPY . .
 ENV NEXT_TELEMETRY_DISABLED 1
 ENV NODE_OPTIONS="--max-old-space-size=500"
 
+# NEXT_PUBLIC_* vars are inlined into the client bundle at build time,
+# so they must be passed in as build args (see .github/workflows/deploy.yml)
+ARG NEXT_PUBLIC_UMAMI_WEBSITE_ID
+ENV NEXT_PUBLIC_UMAMI_WEBSITE_ID=$NEXT_PUBLIC_UMAMI_WEBSITE_ID
+
 RUN npm run build
 
 # Stage 3: Production image
