@@ -44,10 +44,8 @@
     "chipLocation": "📍 Caruaru, Pernambuco · Brazil",
     "chipRole": "💼 Web Developer",
     "chipEducation": "🎓 Computer Science",
-    "intro": "Besides coding, I love doing activities that keep me creative and inspired:",
-    "hobbyCooking": "Cooking (especially desserts and air fryer recipes)",
-    "hobbyGaming": "Playing video games (Chrono Trigger, Undertale, Genshin Impact)",
-    "hobbyArt": "Enjoying art (Van Gogh) and classics (Back to the Future)",
+    "paragraph1": "I became a developer because I like understanding how the rules work behind the scenes. Whether it's designing complex backend integrations, setting up infrastructure, or dissecting the mechanics of classic RPGs, my focus is always on how systems connect.",
+    "paragraph2": "I'm the kind of person who builds side projects to solve everyday problems — from personal finance management to automated bots. When I'm not at the terminal, I'm probably cooking (treating proportions and measurements almost like an exact science), organizing info for some game's community, or revisiting 80s classics. I value things built on solid fundamentals.",
     "quote": "Christian by conviction, Dev by vocation.",
     "quoteAuthor": "— Alessandro"
   },
@@ -111,7 +109,6 @@
     "label": "Project",
     "heading": "<accent>Anki</accent> Deck",
     "description": "Download a ready-made deck for <ankiLink>Anki</ankiLink> with the Gallifreyan alphabet and some common words, to practice reading and memorizing the symbols.",
-    "downloadButton": "Download deck (.apkg)",
-    "comingSoon": "Coming soon — the deck file is still being prepared."
+    "downloadButton": "Download deck (.apkg)"
   }
 }

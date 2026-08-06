@@ -41,10 +41,6 @@ export default async function GallifreyanAnki({ heading = true }: GallifreyanAnk
       >
         {t("downloadButton")}
       </a>
-
-      <p className="mt-4 text-xs text-white/40 fade-up">
-        {t("comingSoon")}
-      </p>
     </div>
   );
 }

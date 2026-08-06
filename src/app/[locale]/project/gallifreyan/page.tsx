@@ -54,7 +54,10 @@ export default async function GallifreyanPage({
             })}
           </p>
           <p>
-            {t.rich("paragraph2", { strong: (chunks) => <strong className="text-white">{chunks}</strong> })}
+            {t.rich("paragraph2", {
+              strong: (chunks) => <strong className="text-white">{chunks}</strong>,
+              nihilLink,
+            })}
           </p>
           <p>{t("paragraph3")}</p>
 

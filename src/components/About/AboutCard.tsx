@@ -13,23 +13,12 @@ const AboutCard: React.FC = () => {
       </div>
 
       <p className="text-white/80 text-[15px] leading-relaxed mb-4">
-        {t("intro")}
+        {t("paragraph1")}
       </p>
 
-      <ul className="space-y-2.5 mb-6 list-none p-0">
-        <li className="flex items-start gap-3 text-white/80 text-sm">
-          <span>🍰</span>
-          {t("hobbyCooking")}
-        </li>
-        <li className="flex items-start gap-3 text-white/80 text-sm">
-          <span>🎮</span>
-          {t("hobbyGaming")}
-        </li>
-        <li className="flex items-start gap-3 text-white/80 text-sm">
-          <span>🎨</span>
-          {t("hobbyArt")}
-        </li>
-      </ul>
+      <p className="text-white/80 text-[15px] leading-relaxed mb-6">
+        {t("paragraph2")}
+      </p>
 
       <blockquote className="pl-4 border-l-2 border-accent italic text-accent text-sm">
         &quot;{t("quote")}&quot;
