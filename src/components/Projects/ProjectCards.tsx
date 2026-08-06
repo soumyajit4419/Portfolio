@@ -51,11 +51,11 @@ const ProjectCards: React.FC<ProjectCardsProps> = ({
   return (
     <div ref={cardRef} className="card-glow rounded-2xl overflow-hidden flex flex-col h-full">
       {/* Project image */}
-      <div className="w-full h-44 overflow-hidden">
+      <div className="w-full aspect-video overflow-hidden">
         <img
           src={imgPath}
           alt={title}
-          className="w-full h-full object-cover opacity-90 transition-transform duration-500 hover:scale-105"
+          className="w-full h-full object-contain opacity-90 transition-transform duration-500 hover:scale-105"
         />
       </div>
 

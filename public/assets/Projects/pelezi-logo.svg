@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2130.38 2105.87">
+  <g id="Layer_2">
+    <g id="outer-ring">
+      <circle cx="1066.72" cy="1053.96" r="827.74" fill="none" stroke="#6366f1" stroke-miterlimit="10" stroke-width="14" />
+    </g>
+    <g id="p-circle">
+      <circle cx="1068.36" cy="1470.13" r="351.83" fill="none" stroke="#6366f1" stroke-miterlimit="10" stroke-width="14" />
+    </g>
+    <path id="p-line" d="M1416.27,1437.47c100.01,13.99,162.62,34.01,162.62,56.23,0,42.3-226.83,76.6-506.64,76.6s-506.64-34.29-506.64-76.6c0-21.15,56.71-40.3,148.39-54.16" fill="none" stroke="#6366f1" stroke-miterlimit="10" stroke-width="15" />
+    <g id="e">
+      <circle cx="1072.47" cy="1471.58" r="174.57" fill="none" stroke="#6366f1" stroke-miterlimit="10" stroke-width="14" />
+    </g>
+    <g id="l-circle">
+      <circle cx="1282" cy="647.42" r="328" fill="none" stroke="#6366f1" stroke-miterlimit="10" stroke-width="14" />
+    </g>
+    <g id="l-dot-one">
+      <circle cx="1614.88" cy="861.01" r="19.39" fill="#6366f1" />
+    </g>
+    <g id="l-dot-two">
+      <circle cx="1563.29" cy="937.55" r="28.67" fill="#6366f1" />
+    </g>
+    <g id="l-dot-three">
+      <circle cx="1486.4" cy="1003.86" r="37.28" fill="#6366f1" />
+    </g>
+    <g id="e-two">
+      <circle cx="1282.67" cy="646.69" r="162.32" fill="none" stroke="#6366f1" stroke-miterlimit="10" stroke-width="14" />
+    </g>
+    <g id="z-circle">
+      <circle cx="342.45" cy="641.36" r="320.68" fill="none" stroke="#6366f1" stroke-miterlimit="10" stroke-width="14" />
+    </g>
+    <g id="i-circle">
+      <circle cx="342.1" cy="635.17" r="158.78" transform="translate(-348.93 427.93) rotate(-45)" fill="none" stroke="#6366f1" stroke-miterlimit="10" stroke-width="14" />
+    </g>
+    <g id="z-dot-one">
+      <circle cx="681.73" cy="444.11" r="18.69" fill="#6366f1" />
+    </g>
+    <g id="z-dot-two">
+      <circle cx="724.57" cy="522.09" r="27.64" fill="#6366f1" />
+    </g>
+    <g id="z-dot-three">
+      <circle cx="747.47" cy="617.24" r="35.94" fill="#6366f1" />
+    </g>
+    <path id="i-line-dot-three" d="M587.71,1656.91c-4.26,7.56-8.31,14.51-12.08,20.83" fill="none" stroke="#6366f1" stroke-linecap="round" stroke-miterlimit="10" stroke-width="7" />
+    <path id="i-line-dot-two" d="M609.55,1617.05c-3.6,7.3-7.15,14.28-10.62,20.92" fill="none" stroke="#6366f1" stroke-linecap="round" stroke-miterlimit="10" stroke-width="11" />
+    <path id="i-line-dot-one" d="M634.6,1565.6c-4.56,10.65-9.15,20.82-13.69,30.48" fill="none" stroke="#6366f1" stroke-linecap="round" stroke-miterlimit="10" stroke-width="14" />
+    <path id="i-line" d="M451.4,747.57c48.15,43.75,177.23,172.56,223.66,386.04,40.75,187.36-4.06,339.19-26.6,402.07" fill="none" stroke="#6366f1" stroke-miterlimit="10" stroke-width="15" />
+  </g>
+</svg>

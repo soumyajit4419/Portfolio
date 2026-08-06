@@ -9,7 +9,7 @@ const imageMap: Record<string, string> = {
   editor: "/assets/Projects/codeEditor.png",
   chatify: "/assets/Projects/chatify.png",
   bitsOfCode: "/assets/Projects/blog.png",
-  gallifreyan: "/assets/Projects/gallifreyan.svg",
+  gallifreyan: "/assets/Projects/pelezi-logo.svg",
 };
 
 const dataByLocale = {
