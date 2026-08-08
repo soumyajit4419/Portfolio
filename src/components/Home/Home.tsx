@@ -250,8 +250,18 @@ const Home: React.FC = () => {
             <div className="w-full md:w-[55%] pb-5 flex justify-center items-center">
               <div
                 ref={logoWrapperRef}
-                className="home-logo-interactive flex flex-col items-center"
+                className="home-logo-interactive relative flex flex-col items-center"
               >
+                <Link
+                  href="/project/gallifreyan"
+                  aria-label="Gallifreyan?"
+                  className="group absolute top-0 right-0 z-10 flex items-center justify-center w-8 h-8 rounded-full border border-accent/40 bg-accent/10 text-accent text-sm font-semibold no-underline transition-all duration-300 hover:bg-accent/25 hover:-translate-y-0.5"
+                >
+                  ?
+                  <span className="pointer-events-none absolute right-full mr-2 top-1/2 -translate-y-1/2 whitespace-nowrap rounded-md bg-black/80 px-2 py-1 text-xs text-white opacity-0 translate-x-1 transition-all duration-200 group-hover:opacity-100 group-hover:translate-x-0">
+                    Gallifreyan?
+                  </span>
+                </Link>
                 <PeleziLogo
                   aria-label="Logo Pelezi interativa"
                   className="w-[78vw] max-w-[540px] md:w-[46vw] md:max-w-[640px] h-auto"
