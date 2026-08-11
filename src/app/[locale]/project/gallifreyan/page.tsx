@@ -72,6 +72,7 @@ export default async function GallifreyanPage({
             <a
               href="/assets/gallifreyan/Linear_Gallifreyan_V3.ttf"
               download
+              data-umami-event="gallifreyan-font-download"
               className="mt-4 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/15 text-accent border border-accent/40 hover:bg-accent/25 text-xs transition-all no-underline"
             >
               {t("downloadFont")}

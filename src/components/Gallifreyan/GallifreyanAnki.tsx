@@ -37,6 +37,7 @@ export default async function GallifreyanAnki({ heading = true }: GallifreyanAnk
       <a
         href={ANKI_DECK_PATH}
         download
+        data-umami-event="gallifreyan-anki-deck-download"
         className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-accent/15 text-accent border border-accent/40 hover:bg-accent/25 text-sm transition-all no-underline fade-up"
       >
         {t("downloadButton")}
