@@ -6,7 +6,6 @@ import { Link, usePathname } from "@/i18n/navigation";
 import { CgGitFork } from "react-icons/cg";
 import { AiFillStar, AiOutlineHome, AiOutlineFundProjectionScreen, AiOutlineUser } from "react-icons/ai";
 import { MdWorkOutline } from "react-icons/md";
-import { BsStars } from "react-icons/bs";
 
 const NavBar: React.FC = () => {
   const [expand, setExpand] = useState(false);
@@ -31,7 +30,6 @@ const NavBar: React.FC = () => {
 
         {/* Brand */}
         <Link href="/" onClick={closeNav} className="flex items-center gap-1.5 text-sm font-semibold no-underline">
-          <BsStars className="text-accent text-base" />
           <span className="text-gradient font-semibold">Pelezi</span>
         </Link>
 

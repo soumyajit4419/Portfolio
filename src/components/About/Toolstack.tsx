@@ -4,7 +4,6 @@ import { getTranslations } from "next-intl/server";
 const tools = [
   { label: "Google Chrome", icon: <img src="/assets/TechIcons/Google Chrome.svg" className="h-4 w-4" alt="" /> },
   { label: "VS Code",        icon: <img src="/assets/TechIcons/vscode.svg" className="h-4 w-4" alt="" /> },
-  { label: "IntelliJ IDEA",  icon: <img src="/assets/TechIcons/intellij-idea.svg" className="h-4 w-4" alt="" /> },
   { label: "Docker",         icon: <img src="/assets/TechIcons/Docker.svg" className="h-4 w-4" alt="" /> },
   { label: "Postman",        icon: <img src="/assets/TechIcons/Postman.svg" className="h-4 w-4" alt="" /> },
 ];
