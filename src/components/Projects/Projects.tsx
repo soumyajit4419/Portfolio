@@ -4,12 +4,13 @@ import ProjectCard from "./ProjectCards";
 import projectsPtBR from "../../data/projects.pt-BR.json";
 import projectsEn from "../../data/projects.en.json";
 
-const imageMap: Record<string, string> = {
-  leaf: "/assets/Projects/leaf.png",
-  editor: "/assets/Projects/codeEditor.png",
-  chatify: "/assets/Projects/chatify.png",
-  bitsOfCode: "/assets/Projects/blog.png",
-  gallifreyan: "/assets/Projects/pelezi-logo.svg",
+/** Imagem de cada projeto. `onWhite`: a área da imagem fica branca (logos, e o cartão do GitHub, que já é branco) */
+const imageMap: Record<string, { src: string; onWhite: "logo" | "card" | false }> = {
+  uvas: { src: "/assets/Projects/uvas.svg", onWhite: "logo" },
+  talentos: { src: "/assets/Projects/talentos.png", onWhite: "logo" },
+  gabriel: { src: "/assets/Projects/gabriel.png", onWhite: "logo" },
+  gallifreyan: { src: "/assets/Projects/pelezi-logo.svg", onWhite: false },
+  holyrics: { src: "/assets/Projects/holyrics.png", onWhite: "card" },
 };
 
 const dataByLocale = {
@@ -21,7 +22,7 @@ const Projects: React.FC = async () => {
   const locale = await getLocale();
   const t = await getTranslations("Projects");
   const projectsData = dataByLocale[locale as keyof typeof dataByLocale] ?? projectsPtBR;
-  const projects = projectsData.map((p) => ({ ...p, imgPath: imageMap[p.imgKey] }));
+  const projects = projectsData.map((p) => ({ ...p, image: imageMap[p.imgKey] }));
 
   return (
     <div className="relative w-full pt-[150px] pb-16">
@@ -40,7 +41,8 @@ const Projects: React.FC = async () => {
           {projects.map((p, i) => (
             <div key={p.title} className="fade-up" style={{ animationDelay: `${i * 80}ms` }}>
               <ProjectCard
-                imgPath={p.imgPath}
+                imgPath={p.image.src}
+                imgOnWhite={p.image.onWhite}
                 isBlog={false}
                 title={p.title}
                 description={p.description}

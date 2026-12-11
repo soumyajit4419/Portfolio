@@ -1,20 +1,20 @@
 [
   {
-    "imgKey": "chatify",
+    "imgKey": "talentos",
     "title": "Talentos",
     "description": "A web-based financial management application. The system includes an API built with Node.js and NestJS, plus a built-in feature to log financial transactions directly via WhatsApp messages.",
     "demoLink": "https://talentos.pelezi.com.br",
     "tags": ["Node.js", "NestJS", "WhatsApp"]
   },
   {
-    "imgKey": "bitsOfCode",
+    "imgKey": "uvas",
     "title": "Portal Uvas",
     "description": "A web system focused on member management and organization. Built with modern technologies to streamline information and process management.",
-    "demoLink": "https://uvas.pelezi.com.br",
+    "demoLink": "https://sistemauvas.com.br",
     "tags": ["Next.js", "React", "TypeScript"]
   },
   {
-    "imgKey": "editor",
+    "imgKey": "gabriel",
     "title": "Gabriel",
     "description": "A WhatsApp bot designed to centralize and manage communications between the 'Portal Uvas' and 'Talentos' projects. Automates communication processes and system integration.",
     "demoLink": "https://gabriel.pelezi.com.br",
@@ -28,7 +28,7 @@
     "tags": ["Next.js", "TypeScript"]
   },
   {
-    "imgKey": "leaf",
+    "imgKey": "holyrics",
     "title": "obs-holyrics-plugin-finder",
     "description": "Development and configuration of a C++ plugin using CMake for the build environment. A project demonstrating low-level development skills and build tooling configuration.",
     "ghLink": "https://github.com/Pelezi/obs-holyrics-plugin-finder",

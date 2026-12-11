@@ -8,6 +8,8 @@ import { BsGithub } from "react-icons/bs";
 
 interface ProjectCardsProps {
   imgPath: string;
+  /** "logo": fundo branco com folga; "card": fundo branco sem folga (imagem que já é branca) */
+  imgOnWhite?: "logo" | "card" | false;
   title: string;
   description: string;
   ghLink?: string;
@@ -19,6 +21,7 @@ interface ProjectCardsProps {
 
 const ProjectCards: React.FC<ProjectCardsProps> = ({
   imgPath,
+  imgOnWhite = false,
   title,
   description,
   ghLink,
@@ -51,7 +54,9 @@ const ProjectCards: React.FC<ProjectCardsProps> = ({
   return (
     <div ref={cardRef} className="card-glow rounded-2xl overflow-hidden flex flex-col h-full">
       {/* Project image */}
-      <div className="w-full aspect-video overflow-hidden">
+      <div
+        className={`w-full aspect-video overflow-hidden ${imgOnWhite ? "bg-white" : ""} ${imgOnWhite === "logo" ? "p-8" : ""}`}
+      >
         <img
           src={imgPath}
           alt={title}
